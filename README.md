@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> This repo started when there was no reliable way to get this data. Since then, you have the option to get reliable and up-to-date data from the source using https://api.address.gov.sa.
+> 
+> This repo is now a public archive, and it won't be updated with new data.
+
+
+
 # Saudi-Arabia-Regions-Cities-and-Districts
 Raw data for Saudi Arabia's 13 regions, over 4580 cities and 3730 districts in both Arabic and English.
 
