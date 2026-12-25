@@ -26,8 +26,12 @@ This is a list of some of the open source projects based on this data:
 All contributions are welcome! 😊
 Please only send PRs that benefit most users or have a common use case. For special use cases, please publish them to a separate repo.
 
+
 ## Issues
 If you find an issue with the data please open an issue. If you're looking for help in using the data in your own projects, please use the appropriate forums, such as StackOverflow.
+
+Please don't open issues for licensing inquiries. If you need written permission for distribution or licensing, I would recommend using https://api.address.gov.sa
+
 
 
 ## License
